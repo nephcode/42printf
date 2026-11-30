@@ -6,19 +6,31 @@ _This activity has been created as part of the 42 curriculum by nephcohe_
 
 # PRINTF C
 
+Build in Public [My 42 CommonCore Project]()
+online README on github
+
 my personal printf, just for test my skills, 42 commonCore.
 
 ## DESCRIPTION
 
-files list
+### files list
 
 | name | content | dependance |
 | ---- | ------- | ---------- |
 
-| %c
-Arguments type
+### Arguments type
 
-|SYMBOL|TYPE|DESC|
+| SYMBOL | TYPE           | OUTPUT                                    |
+| -----: | :------------- | ----------------------------------------- |
+|   `%c` | `int`          | Character                                 |
+|   `%d` | `int`          | Base 10 signed decimal                    |
+|   `%i` | `int`          | Base 10 signed integer                    |
+|   `%u` | `unsigned int` | Base 10 unsigned integer                  |
+|   `%x` | `unsigned int` | Base 16 Hexa unsigned integer `lowercase` |
+|   `%X` | `unsigned int` | Base 16 Hexa unsigned integer `UPPERCASE` |
+|   `%s` | `char *`       | String chain                              |
+|   `%p` | `void *`       | Hexa prefix `0x2a`                        |
+|   `%%` | `none`         | Print a "%" symbol _:0)_                  |
 
 ## INSTRUCTIONS
 
