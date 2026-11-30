@@ -77,6 +77,8 @@ references [variadic functions](https://en.cppreference.com/c/variadic“)
 
 42jaccuzi // peer learning // 42 review & notes
 
+https://www.youtube.com/watch?v=7Sph8JlRo0g variadic tutorial
+
 ## AI LLM
 
 <!-- FOOTER -->
