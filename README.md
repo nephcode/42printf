@@ -5,9 +5,20 @@ _This activity has been created as part of the 42 curriculum by nephcohe_
 ![Header](https://42core.media.illuminateam.com/readmeHeader-42printf.png)
 
 # PRINTF C
-my personal printf, just for test my skills, 42 commonCore. 
+
+my personal printf, just for test my skills, 42 commonCore.
 
 ## DESCRIPTION
+
+files list
+
+| name | content | dependance |
+| ---- | ------- | ---------- |
+
+| %c
+Arguments type
+
+|SYMBOL|TYPE|DESC|
 
 ## INSTRUCTIONS
 
@@ -26,7 +37,7 @@ https://github.com/nephcode/42unitest.git
 Please use the flags like `cc -flag functionName -o programName`
 
 ```bash
-cc -Wall -Wextra -Werror functionName -o programName 
+cc -Wall -Wextra -Werror functionName -o programName
 ```
 
 Functions have a specific test Main in comment. if you want to test the function with argv parameter it is ok
@@ -38,7 +49,7 @@ Functions have a specific test Main in comment. if you want to test the function
 Check the memory (exemple calloc)
 
 ```bash
- valgrind --leak-check=full ./calloc_test 5
+ valgrind --leak-check=full ./program
 ```
 
 Makefile
@@ -47,8 +58,14 @@ Makefile
 make
 ```
 
-## RESSOURCES
+## RESSOURCES (draft)
 
+call library **<stdarg.h>**
+references [variadic functions](https://en.cppreference.com/c/variadic“)
+
+42jaccuzi // peer learning // 42 review & notes
+
+## AI LLM
 
 <!-- FOOTER -->
 
