@@ -6,11 +6,10 @@
 /*   By: nephcohe <nepcohen@learner.42.tech>                /#/      /#/      */
 /*                                                         /#/____  |#| /|    */
 /*   Created: 2026/12/01 04:15:10 by nephcohe             |#######| |#|/#|    */
-/*   Updated: 2026/12/01 05:33:29 by nephcohe                   |#|  NEPH     */
+/*   Updated: 2026/12/01 13:39:11 by nephcohe                   |#|  NEPH     */
 /*                                                                            */
 /* ************************************************************************** */
 #include "../ft_printf.h"
-#include <unistd.h>
 
 /* PROG ********************************************************************* */
 int	nephnbr(int number)

@@ -6,14 +6,13 @@
 /*   By: nephcohe <nepcohen@learner.42.tech>                /#/      /#/      */
 /*                                                         /#/____  |#| /|    */
 /*   Created: 2026/12/01 05:43:15 by nephcohe             |#######| |#|/#|    */
-/*   Updated: 2026/12/01 08:13:35 by nephcohe                   |#|  NEPH     */
+/*   Updated: 2026/12/01 13:47:23 by nephcohe                   |#|  NEPH     */
 /*                                                                            */
 /* ************************************************************************** */
 #include "../ft_printf.h"
-#include <unistd.h>
 
 /* PROG ********************************************************************* */
-char	nephstr(char *str)
+int	nephstr(char *str)
 {
 	int	count;
 

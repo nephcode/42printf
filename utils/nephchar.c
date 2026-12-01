@@ -6,10 +6,10 @@
 /*   By: nephcohe <nepcohen@learner.42.tech>                /#/      /#/      */
 /*                                                         /#/____  |#| /|    */
 /*   Created: 2026/12/01 03:55:38 by nephcohe             |#######| |#|/#|    */
-/*   Updated: 2026/12/01 04:10:35 by nephcohe                   |#|  NEPH     */
+/*   Updated: 2026/12/01 13:38:41 by nephcohe                   |#|  NEPH     */
 /*                                                                            */
 /* ************************************************************************** */
-#include <unistd.h>
+#include "../printf.h"
 
 /* ************************************************************************** */
 int	nephchar(char character)
