@@ -6,7 +6,7 @@
 /*   By: nephcohe <nepcohen@learner.42.tech>                /#/      /#/      */
 /*                                                         /#/____  |#| /|    */
 /*   Created: 2026/12/01 09:30:02 by nephcohe             |#######| |#|/#|    */
-/*   Updated: 2026/12/01 13:37:53 by nephcohe                   |#|  NEPH     */
+/*   Updated: 2026/12/01 18:38:28 by nephcohe                   |#|  NEPH     */
 /*                                                                            */
 /* ************************************************************************** */
 #include "../ft_printf.h"
@@ -41,8 +41,7 @@ int	nephbase(uintptr_t number, const char *base)
 	}
 	result = nephchar(base[number % length]);
 	if (result == -1)
-		;
-	return (-1);
+		return (-1);
 	return (count + result);
 }
 /* ************************************************************************** */

@@ -6,12 +6,12 @@
 /*   By: nepcohen <nepcohen@learner.42.tech>                /#/      /#/      */
 /*                                                         /#/____  |#| /|    */
 /*   Created: 2026/11/18 19:16:42 by nepcohen             |#######| |#|/#|    */
-/*   Updated: 2026/12/01 13:32:48 by nephcohe                   |#|  NEPH     */
+/*   Updated: 2026/12/01 19:05:17 by nephcohe                   |#|  NEPH     */
 /*                                                                            */
 /* ************************************************************************** */
 #include "ft_printf.h"
 
-/* PROG ======================================================================*/
+/* PROG ===================================================================== */
 
 /*  Nephparse ----------------------------------------- Flemme -------------- */
 static int	nephparse(const char *format, va_list *arguments)
@@ -52,7 +52,7 @@ int	ft_printf(const char *format, ...)
 	va_start(arguments, format);
 	result = nephparse(format, &arguments);
 	va_end(arguments);
-	return (count);
+	return (result);
 }
 /*============================================================================*/
 /*============================================================================*/

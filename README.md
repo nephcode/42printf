@@ -6,8 +6,7 @@ _This activity has been created as part of the 42 curriculum by nephcohe_
 
 # PRINTF C
 
-Build in Public [My 42 CommonCore Project]()
-online README on github
+Build in Public [My 42 CommonCore Project](https://github.com/users/nephcode/projects/8)
 
 Example :
 
@@ -21,14 +20,13 @@ my personal printf, just for test my skills, 42 commonCore.
 
 ### files list
 
-| NAME            | USE                      | SYNC | COMMENT |
-| --------------- | ------------------------ | ---- | ------- |
-| README.md       | I love to write README   |      |         |
-| Makefile        | compile function         |      |         |
-| ft_printf.h     | prototypes               |      |         |
-| ft_printf.c     | Orchestration            |      |         |
-| neph_dispatch.c | type & variadic selector |      |         |
-| utils/          | tools fonctions          |      |         |
+| NAME        | USE                    |
+| ----------- | ---------------------- |
+| README.md   | I love to write README |
+| Makefile    | compile function       |
+| ft_printf.h | prototypes             |
+| ft_printf.c | Orchestration          |
+| utils/      | tools fonctions        |
 
 ### Arguments type
 
@@ -61,7 +59,7 @@ https://github.com/nephcode/42unitest.git
 Please use the flags like `cc -flag functionName -o programName`
 
 ```bash
-cc -Wall -Wextra -Werror functionName -o programName
+cc -Wall -Wextra -Werror -I. functionName -o programName
 ```
 
 Functions have a specific test Main in comment. if you want to test the function with argv parameter it is ok
@@ -70,26 +68,25 @@ Functions have a specific test Main in comment. if you want to test the function
 ./programeName [paramater1] [parameter2]
 ```
 
-Check the memory (exemple calloc)
-
-```bash
- valgrind --leak-check=full ./program
-```
-
 Makefile
 
 ```bash
 make
 ```
 
-## RESSOURCES (draft)
+## RESOURCES (draft)
 
 call library **<stdarg.h>**
-references [variadic functions](https://en.cppreference.com/c/variadic“)
 
-42jaccuzi // peer learning // 42 review & notes
+Ellipse `...` is a magick trick
 
-https://www.youtube.com/watch?v=7Sph8JlRo0g variadic tutorial
+| references        | type                                                             |
+| ----------------- | ---------------------------------------------------------------- |
+| Custom 42 session | [42 jacuzzi](https://github.com/nephcode/42jacuzzi)              |
+| References        | [variadic functions](https://en.cppreference.com/c/variadic)     |
+| Tutorial Youtube  | [Variadic Tutorial](https://www.youtube.com/watch?v=7Sph8JlRo0g) |
+
+**Specials mentions :// peer learning // 42 review & notes**
 
 ## AI LLM
 

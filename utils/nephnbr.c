@@ -6,7 +6,7 @@
 /*   By: nephcohe <nepcohen@learner.42.tech>                /#/      /#/      */
 /*                                                         /#/____  |#| /|    */
 /*   Created: 2026/12/01 04:15:10 by nephcohe             |#######| |#|/#|    */
-/*   Updated: 2026/12/01 13:39:11 by nephcohe                   |#|  NEPH     */
+/*   Updated: 2026/12/01 19:43:23 by nephcohe                   |#|  NEPH     */
 /*                                                                            */
 /* ************************************************************************** */
 #include "../ft_printf.h"
@@ -14,23 +14,21 @@
 /* PROG ********************************************************************* */
 int	nephnbr(int number)
 {
-	int	count;
-
-	if (number < "-2147483647")
+	if (number < -2147483647)
 	{
 		write(1, "-2147483648", 11);
-		return ;
+		return (0);
 	}
 	if (number < 0)
 	{
-		nephchar("-");
+		nephchar('-');
 		number = -number;
 	}
 	if (number >= 10)
 	{
 		nephnbr(number / 10);
 	}
-	nephchar((number % 10) + '0');
+	return (nephchar((number % 10) + '0'));
 }
 
 /* ************************************************************************** */

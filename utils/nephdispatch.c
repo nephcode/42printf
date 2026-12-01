@@ -6,13 +6,13 @@
 /*   By: nephcohe <nepcohen@learner.42.tech>                /#/      /#/      */
 /*                                                         /#/____  |#| /|    */
 /*   Created: 2026/12/01 08:42:58 by nephcohe             |#######| |#|/#|    */
-/*   Updated: 2026/12/01 12:03:54 by nephcohe                   |#|  NEPH     */
+/*   Updated: 2026/12/01 19:34:08 by nephcohe                   |#|  NEPH     */
 /*                                                                            */
 /* ************************************************************************** */
 #include "../ft_printf.h"
 
 /* ************************************************************************** */
-int	nephdispatch(char character, va_list args)
+int	nephdispatch(char character, va_list *arguments)
 {
 	if (character == '%')
 		return (nephchar('%'));
@@ -23,7 +23,7 @@ int	nephdispatch(char character, va_list args)
 	if (character == 'u')
 		return (nephbase(va_arg(*arguments, unsigned int), "0123456789"));
 	if (character == 'x')
-		return (nephbase(va_arg(*argument, unsigned int), "0123456789abcdef"));
+		return (nephbase(va_arg(*arguments, unsigned int), "0123456789abcdef"));
 	if (character == 'X')
 		return (nephbase(va_arg(*arguments, unsigned int), "0123456789ABCDEF"));
 	if (character == 's')
@@ -33,5 +33,5 @@ int	nephdispatch(char character, va_list args)
 	return (-1);
 }
 /* ************************************************************************** */
-/* please let me code this with switch/case
+/* please let me code this with switch/case --------------------------------- */
 /* ************************************************************************** */
