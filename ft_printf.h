@@ -6,24 +6,26 @@
 /*   By: nephcohe <nepcohen@learner.42.tech>                /#/      /#/      */
 /*                                                         /#/____  |#| /|    */
 /*   Created: 2026/12/01 05:53:18 by nephcohe             |#######| |#|/#|    */
-/*   Updated: 2026/12/01 06:02:16 by nephcohe                   |#|  NEPH     */
+/*   Updated: 2026/12/01 12:13:28 by nephcohe                   |#|  NEPH     */
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef FR_PRINTF_H
+#ifndef FT_PRINTF_H
 # define FT_PRINTF_H
+
+# include <sdting.h>
 # include <stdarg.h>
-# include <stddef.h>
-# include <stdio.h>
 # include <unistd.h>
 
 /* PROTOTYPES =============================================================== */
-int	nephchar(int character);
-int	nephbase(int base);
-int	nephnbr(int number);
-int	nephstr(int str);
-int	nephptr(int *c);
+int	ft_printf(const char *format, ***);
 
-int	neph_dispatch(arg...);
+int	nephdispatch(char character, va_list *arguments);
+int	nephbase(uintptr_t number, const char *base);
+int	nephchar(char character);
+int	nephnbr(int number);
+int	nephstr(char *str);
+int	nephptr(void *ptr);
+
 /* ========================================================================== */
 #endif

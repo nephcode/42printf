@@ -15,7 +15,7 @@ NAME = libftprintf.a
 CC = cc
 
 CFLAGS = -Wall -Wextra -Werror
-CPPFLAGS = -I
+CPPFLAGS = -I.
 
 SRCS = ft_printf.c \
 	   utils/nephdispatch.c \
@@ -32,7 +32,7 @@ all: $(NAME)
 $(NAME): $(OBJS)
 	ar rcs $(NAME) $(OBJS)
 
-%.o: %.c libft.h
+%.o: %.c ft_printf.h
 	$(CC) $(CFLAGS) $(CPPFLAGS) -c $< -o $@
 
 clean:
@@ -44,5 +44,4 @@ fclean: clean
 re: fclean all
 
 .PHONY: all clean fclean re
-
 
