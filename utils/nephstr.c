@@ -6,7 +6,7 @@
 /*   By: nephcohe <nepcohen@learner.42.tech>                /#/      /#/      */
 /*                                                         /#/____  |#| /|    */
 /*   Created: 2026/12/01 05:43:15 by nephcohe             |#######| |#|/#|    */
-/*   Updated: 2026/12/01 23:46:12 by nephcohe                   |#|  NEPH     */
+/*   Updated: 2026/12/01 23:52:41 by nephcohe                   |#|  NEPH     */
 /*                                                                            */
 /* ************************************************************************** */
 #include "../ft_printf.h"
@@ -22,7 +22,8 @@ int	nephstr(char *str)
 	while (str[count] != '\0')
 	{
 		if (nephchar(str[count]) == -1)
-			return ((-1)count++);
+			return (-1);
+		count++;
 	}
 	return (count);
 }
