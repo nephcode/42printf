@@ -9,28 +9,40 @@ _This activity has been created as part of the 42 curriculum by nephcohe_
 Build in Public [My 42 CommonCore Project]()
 online README on github
 
+Example :
+
+```
+ft_printf("%d %s %c", 42, "ft_bodycount", 'A');
+```
+
 my personal printf, just for test my skills, 42 commonCore.
 
 ## DESCRIPTION
 
 ### files list
 
-| name | content | dependance |
-| ---- | ------- | ---------- |
+| NAME            | USE                      | SYNC | COMMENT |
+| --------------- | ------------------------ | ---- | ------- |
+| README.md       | I love to write README   |      |         |
+| Makefile        | compile function         |      |         |
+| ft_printf.h     | prototypes               |      |         |
+| ft_printf.c     | Orchestration            |      |         |
+| neph_dispatch.c | type & variadic selector |      |         |
+| neph_utils.c    | tools fonctions          |      |         |
 
 ### Arguments type
 
-| SYMBOL | TYPE           | OUTPUT                                    |
-| -----: | :------------- | ----------------------------------------- |
-|   `%c` | `int`          | Character                                 |
-|   `%d` | `int`          | Base 10 signed decimal                    |
-|   `%i` | `int`          | Base 10 signed integer                    |
-|   `%u` | `unsigned int` | Base 10 unsigned integer                  |
-|   `%x` | `unsigned int` | Base 16 Hexa unsigned integer `lowercase` |
-|   `%X` | `unsigned int` | Base 16 Hexa unsigned integer `UPPERCASE` |
-|   `%s` | `char *`       | String chain                              |
-|   `%p` | `void *`       | Hexa prefix `0x2a`                        |
-|   `%%` | `none`         | Print a "%" symbol _:0)_                  |
+| SYMBOL | TYPE           | OUTPUT                                    | DISPATCH |
+| -----: | :------------- | ----------------------------------------- | -------- |
+|   `%c` | `int`          | Character                                 | nephchar |
+|   `%d` | `int`          | Base 10 signed decimal                    | nephnbr  |
+|   `%i` | `int`          | Base 10 signed integer                    | nephnbr  |
+|   `%u` | `unsigned int` | Base 10 unsigned integer                  | nephbase |
+|   `%x` | `unsigned int` | Base 16 Hexa unsigned integer `lowercase` | nephbase |
+|   `%X` | `unsigned int` | Base 16 Hexa unsigned integer `UPPERCASE` | nephbase |
+|   `%s` | `char *`       | String chain                              | nephstr  |
+|   `%p` | `void *`       | Hexa prefix `0x2a` = ascii 42             | nephptr  |
+|   `%%` | `none`         | Print a "%" symbol _:0)_                  | nephchar |
 
 ## INSTRUCTIONS
 
