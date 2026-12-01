@@ -6,7 +6,7 @@
 /*   By: nephcohe <nepcohen@learner.42.tech>                /#/      /#/      */
 /*                                                         /#/____  |#| /|    */
 /*   Created: 2026/12/01 10:12:16 by nephcohe             |#######| |#|/#|    */
-/*   Updated: 2026/12/01 10:58:13 by nephcohe                   |#|  NEPH     */
+/*   Updated: 2026/12/01 11:12:26 by nephcohe                   |#|  NEPH     */
 /*                                                                            */
 /* ************************************************************************** */
 #include "../ft_printf.h"
@@ -18,14 +18,15 @@ int	nephptr(void *ptr)
 	int	result;
 
 	if (!ptr)
-		return (nephstr('NULL');
-	count = nephstr('0x');
+		return (nephstr("NULL"));
+	count = nephstr("0x");
 	if (count == -1)
 		return (-1);
-	result = nephbase((uintptr_t)ptr, '0123456789abcdef');
+	result = nephbase((uintptr_t)ptr, "0123456789abcdef");
 	if (result == -1)
 		return (-1);
 	return (count + result);
 }
+
 /* ************************************************************************** */
 /* ************************************************************************** */

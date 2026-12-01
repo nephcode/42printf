@@ -18,7 +18,7 @@ CFLAGS = -Wall -Wextra -Werror
 CPPFLAGS = -I
 
 SRCS = ft_printf.c \
-	   neph_dispatch.c \
+	   utils/nephdispatch.c \
 	   utils/nephchar.c \
 	   utils/nephbase.c \
 	   utils/nephnbr.c \
