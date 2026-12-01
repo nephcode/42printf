@@ -28,7 +28,7 @@ my personal printf, just for test my skills, 42 commonCore.
 | ft_printf.h     | prototypes               |      |         |
 | ft_printf.c     | Orchestration            |      |         |
 | neph_dispatch.c | type & variadic selector |      |         |
-| neph_utils.c    | tools fonctions          |      |         |
+| utils/          | tools fonctions          |      |         |
 
 ### Arguments type
 
@@ -41,7 +41,7 @@ my personal printf, just for test my skills, 42 commonCore.
 |   `%x` | `unsigned int` | Base 16 Hexa unsigned integer `lowercase` | nephbase |
 |   `%X` | `unsigned int` | Base 16 Hexa unsigned integer `UPPERCASE` | nephbase |
 |   `%s` | `char *`       | String chain                              | nephstr  |
-|   `%p` | `void *`       | Hexa prefix `0x2a` = ascii 42             | nephptr  |
+|   `%p` | `void *`       | Hexa prefix `0x2a` = 42                   | nephptr  |
 |   `%%` | `none`         | Print a "%" symbol _:0)_                  | nephchar |
 
 ## INSTRUCTIONS
