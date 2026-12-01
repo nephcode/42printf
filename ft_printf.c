@@ -6,27 +6,51 @@
 /*   By: nepcohen <nepcohen@learner.42.tech>                /#/      /#/      */
 /*                                                         /#/____  |#| /|    */
 /*   Created: 2026/11/18 19:16:42 by nepcohen             |#######| |#|/#|    */
-/*   Updated: 2026/12/01 11:26:32 by nephcohe                   |#|  NEPH     */
+/*   Updated: 2026/12/01 13:32:48 by nephcohe                   |#|  NEPH     */
 /*                                                                            */
 /* ************************************************************************** */
 #include "ft_printf.h"
-#include <stdarg.h>
 
 /* PROG ======================================================================*/
-int	ft_printf(const char *format, ...)
+
+/*  Nephparse ----------------------------------------- Flemme -------------- */
+static int	nephparse(const char *format, va_list *arguments)
 {
-	int		index;
+	size_t	index;
 	int		count;
 	int		result;
-	va_list	arguments;
 
 	index = 0;
 	count = 0;
-	va_start(arguments, format);
-	while ()
+	while (format[index])
 	{
-		//
+		if (format[index] == '%')
+		{
+			index++;
+			if (!format[index])
+				return (-1);
+			result = nephdispatch(format[index], arguments);
+		}
+		else
+			result = nephchar(format[index]);
+		if (result == -1)
+			return (-1);
+		count += result;
+		index++;
 	}
+	return (count);
+}
+/*  Printf ------------------------------------------------------------------ */
+
+int	ft_printf(const char *format, ...)
+{
+	int		result;
+	va_list	arguments;
+
+	if (!format)
+		return (-1);
+	va_start(arguments, format);
+	result = nephparse(format, &arguments);
 	va_end(arguments);
 	return (count);
 }
