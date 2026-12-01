@@ -1,18 +1,18 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                             /#/  |#/|#|    */
-/*   neph_dispatch.c                                          /#/   |/ |#|    */
+/*   nephdispatch.c                                           /#/   |/ |#|    */
 /*                                                           /#/      /#/     */
 /*   By: nephcohe <nepcohen@learner.42.tech>                /#/      /#/      */
 /*                                                         /#/____  |#| /|    */
 /*   Created: 2026/12/01 08:42:58 by nephcohe             |#######| |#|/#|    */
-/*   Updated: 2026/12/01 09:23:51 by nephcohe                   |#|  NEPH     */
+/*   Updated: 2026/12/01 11:06:02 by nephcohe                   |#|  NEPH     */
 /*                                                                            */
 /* ************************************************************************** */
 #include "../ft_printf.h"
 
 /* ************************************************************************** */
-int	neph_dispatch(char character, va_list args)
+int	nephdispatch(char character, va_list args)
 {
 	if (character == '%')
 		return (nephchar('%'));
