@@ -71,16 +71,37 @@ Functions have a specific test Main in comment. if you want to test the function
 Makefile
 
 ```bash
-make
+make            // Compile the *.c, *.h #include
+
+make fclean     // Clean folder *.o, *.a
 ```
 
-## RESOURCES (draft)
+## RESOURCES
 
-call library **<stdarg.h>**
+### call library **<stdarg.h>**
 
-Ellipse `...` is a magick trick
+| FUNCTIONS | PROTOTYPES | USAGE              |
+| --------- | :--------: | ------------------ |
+| va_start  |     //     | init the variadic  |
+| va_arg    |     //     | add arguments      |
+| va_list   |     //     | declare the marker |
+| va_copy   |     //     | duplicate list     |
+| va_end    |     //     | clean declaration  |
 
-| references        | type                                                             |
+Ellipse `...` is a magick trick to enter in the new world to introduce the variadic. After this event you have the power on the type. you need to unterstand the promotion.
+
+| TYPE      | PROMOTION |   SAME    |
+| --------- | :-------: | :-------: |
+| `char`    |   `int`   |    //     |
+| `short`   |   `int`   |    //     |
+| `bool`    |   `int`   |    //     |
+| `float`   | `double`  |    //     |
+| `int`     |    //     |   `int`   |
+| `long`    |    //     |  `long`   |
+| `double`  |    //     | `double`  |
+| `pointer` |    //     | `pointer` |
+
+| REFERENCES        | URI                                                              |
 | ----------------- | ---------------------------------------------------------------- |
 | Custom 42 session | [42 jacuzzi](https://github.com/nephcode/42jacuzzi)              |
 | References        | [variadic functions](https://en.cppreference.com/c/variadic)     |
@@ -88,7 +109,9 @@ Ellipse `...` is a magick trick
 
 **Specials mentions :// peer learning // 42 review & notes**
 
-## AI LLM
+### AI LLM
+
+Generate a podcast with Gemini about variadic. Debug the nil/null between macOs & 42session Linux. I use it to understand the difference C23 conventions `f(...)`, `__VA_OPT__` for colon `,` variadic.
 
 <!-- FOOTER -->
 
