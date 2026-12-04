@@ -6,7 +6,7 @@
 /*   By: nephcohe <nepcohen@learner.42.tech>                /#/      /#/      */
 /*                                                         /#/____  |#| /|    */
 /*   Created: 2026/12/01 08:42:58 by nephcohe             |#######| |#|/#|    */
-/*   Updated: 2026/12/01 19:34:08 by nephcohe                   |#|  NEPH     */
+/*   Updated: 2026/12/04 15:56:00 by nephcohe                   |#|  NEPH     */
 /*                                                                            */
 /* ************************************************************************** */
 #include "../ft_printf.h"
@@ -16,6 +16,8 @@ int	nephdispatch(char character, va_list *arguments)
 {
 	if (character == '%')
 		return (nephchar('%'));
+	if (character == 'a')
+		return (nephstr("my awesome 42"));
 	if (character == 'c')
 		return (nephchar(va_arg(*arguments, int)));
 	if (character == 'd' || character == 'i')

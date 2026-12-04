@@ -56,10 +56,10 @@ Import main test from nephcode repository. Download Libft test & main from :
 https://github.com/nephcode/42unitest.git
 ```
 
-Please use the flags like `cc -flag functionName -o programName`
+Please use the flags like `cc -flag lib.a mainName.c -o programName`
 
 ```bash
-cc -Wall -Wextra -Werror -I. functionName -o programName
+cc -Wall -Wextra -Werror -I. libftprintf.a main.c -o print 
 ```
 
 Functions have a specific test Main in comment. if you want to test the function with argv parameter it is ok
